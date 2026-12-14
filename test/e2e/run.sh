@@ -7,9 +7,9 @@ LABEL=$(basename "${SPEC}" .spec.ts)
 
 REPO=$( cd "${DIR}/../.." && pwd )
 
-export PLAYWRIGHT_FULL_DOMAIN=bookworm.com
-export PLAYWRIGHT_APP_DOMAIN=rocketchat.bookworm.com
-export PLAYWRIGHT_DEVICE_HOST=rocketchat.bookworm.com
+export PLAYWRIGHT_FULL_DOMAIN=trixie.com
+export PLAYWRIGHT_APP_DOMAIN=rocketchat.trixie.com
+export PLAYWRIGHT_DEVICE_HOST=rocketchat.trixie.com
 export PLAYWRIGHT_DEVICE_USER=testuser
 export PLAYWRIGHT_DEVICE_PASSWORD=Password1
 export PLAYWRIGHT_SSH_USER=root
